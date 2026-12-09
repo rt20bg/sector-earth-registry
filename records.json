@@ -17,10 +17,10 @@
       "id": "SE-CAD-0002",
       "subject": "Earth Orbital & Cis-Lunar Zone (LEO / Luna)",
       "classification": "Orbital Infrastructure & Helium-3 Strategic Reserve",
-      "status": "RESERVED / CONCESSION REQUIRED",
+      "status": "OPEN FOR TERRESTRIAL NATIONS",
       "dateIssued": "2026-12-09",
-      "summary": "Encompasses Low Earth Orbit and the cis-lunar region, including lunar helium-3 resource interests. Reserved pending review of prospective concession filings.",
-      "notes": "No concessions currently granted."
+      "summary": "Encompasses Earth orbital space and the cis-lunar region, including the Moon and its helium-3 resources. All terrestrial nations and their duly authorized operators enjoy open access, exploration, use, and extraction under Clause I.7, without Imperial permission, filing, or fees. Non-terrestrial entities remain subject to the concession protocol.",
+      "notes": "Standing exemption under Clause I.7; no individual concessions required for eligible terrestrial activities."
     },
     {
       "id": "SE-CAD-0003",
@@ -85,7 +85,7 @@
       "status": "ACTIVE",
       "dateIssued": "2026-12-09",
       "summary": "Establishes the protocol for prospective extraterrestrial and interplanetary resource concessions, including preliminary inquiries, technical filings, negotiated consideration, and registration of mutually accepted agreements. See Section III.",
-      "notes": "Reference instrument for all cadastral entries marked RESERVED, UNALLOCATED, or OPEN FOR DEEP-SPACE CONCESSION INQUIRIES."
+      "notes": "Subject to the terrestrial access exemption under Clause I.7."
     }
   ]
 }
