@@ -1,0 +1,68 @@
+{
+  "registry": "Central Archival Ledger — Sector Earth",
+  "seal": "𐤀𐤁𐤂",
+  "lastUpdated": "2026-01-01",
+  "records": [
+    {
+      "id": "EOE-2026-0001",
+      "subject": "Imperial Seat of Dobrich, Sector Earth",
+      "classification": "Foundational Constitutional Act",
+      "status": "ACTIVE",
+      "dateIssued": "2026-01-01",
+      "summary": "Establishes the administrative capital of Sector Earth in Dobrich and institutes the Central Archival Ledger under the authority of the Emperor of Earth.",
+      "notes": "Filed at the Seat of the Crown. All subsequent decrees reference this Act as foundational authority."
+    },
+    {
+      "id": "EOE-2026-0002",
+      "subject": "Microsoft Corporation",
+      "classification": "Imperial Edict No. 0002",
+      "status": "ISSUED",
+      "dateIssued": "2026-01-03",
+      "summary": "Official directive regarding planetary software order, unsolicited system updates, and compliance with Imperial interface standards across Sector Earth.",
+      "notes": "Respondent has not yet acknowledged receipt. Reminder notice pending."
+    },
+    {
+      "id": "EOE-2026-0006-A",
+      "subject": "United States Orbital Sector (Washington)",
+      "classification": "Low Earth Orbit (LEO) Construction License",
+      "status": "LICENSED (EX-OFFICIO)",
+      "dateIssued": "2026-01-10",
+      "summary": "Sovereign building permit authorizing satellite constellations and orbital infrastructure between 400 km and 1,200 km altitude, granted with amnesty for prior launches provided transit corridors to the Trans-Plutonian Station remain unobstructed.",
+      "notes": "Issued ex-officio to avoid unnecessary demolition proceedings."
+    },
+    {
+      "id": "EOE-2026-0006-B",
+      "subject": "Eurasian Orbital Sector (Moscow)",
+      "classification": "Low Earth Orbit (LEO) Construction License",
+      "status": "LICENSED (EX-OFFICIO)",
+      "dateIssued": "2026-01-10",
+      "summary": "Sovereign orbital construction permit covering inclined and polar low-Earth trajectories, subject to standard Imperial fire-safety and orbital debris protocols.",
+      "notes": "Issued ex-officio, concurrent with EOE-2026-0006-A and EOE-2026-0006-C."
+    },
+    {
+      "id": "EOE-2026-0006-C",
+      "subject": "Eastern Orbital Sector (Beijing)",
+      "classification": "Low Earth Orbit (LEO) Station Operation Permit",
+      "status": "LICENSED (EX-OFFICIO)",
+      "dateIssued": "2026-01-10",
+      "summary": "Sovereign operating license for orbital station modules at 41.5° inclination, issued ex-officio by the Chief Inspectorate to prevent mandatory demolition proceedings for unpermitted orbital structures.",
+      "notes": "Issued ex-officio, concurrent with EOE-2026-0006-A and EOE-2026-0006-B."
+    },
+    {
+      "id": "EOE-2026-0007-NZ",
+      "subject": "Mahia Launch Complex (New Zealand / Rocket Lab)",
+      "classification": "Notice of Orbital Violation & Weekly Billing",
+      "status": "IN VIOLATION / ACTIVE BILLING",
+      "dateIssued": "2026-01-14",
+      "summary": "Unauthorized construction and unpermitted payload deployment into Low Earth Orbit (500 km) without prior architectural visa from Dobrich. Assessed a recurring weekly administrative fee of 10.00 Imperial Credits (Invoice #NZ-001) pending full regularization or placement of the Phoenician Stop-Marker 𐤀𐤁𐤂 upon the launch trajectory.",
+      "notes": "Invoice #NZ-001 recurs weekly until regularization. No payment received to date.",
+      "invoice": {
+        "number": "NZ-001",
+        "amount": 10.0,
+        "currency": "Imperial Credits",
+        "frequency": "WEEKLY",
+        "status": "OUTSTANDING"
+      }
+    }
+  ]
+}

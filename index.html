@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sovereign Imperial Administration of Sector Earth</title>
+<meta name="description" content="Official public terminal of the Sovereign Imperial Administration of Sector Earth — Central Archival Ledger, Orbital Inspectorate, and Citizen Registry. Seat of the Crown: Dobrich." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2305070a'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23f0c84b'%3E%F0%90%A4%80%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="crt-overlay" aria-hidden="true"></div>
+
+<div class="ticker-bar" aria-hidden="true">
+  <div class="ticker-track">
+    IMPERIAL BULLETIN — Edict No. 0002 remains unacknowledged by Microsoft Corporation · Invoice #NZ-001 remains OUTSTANDING, Mahia Launch Complex · Trans-Plutonian Station reports nominal containment levels · Orbital Inspectorate reminds all sectors: transit corridors must remain unobstructed · Citizen enrollment now open at the Central Registry · The Crown thanks Sector Earth for its continued, if reluctant, compliance ·&nbsp;
+  </div>
+</div>
+
+<div class="notice-strip">
+  <strong>Constitutional &amp; Jurisdictional Notice:</strong>
+  This is an independent, private, extraterrestrial archival registry, maintained outside all terrestrial state, national and municipal jurisdictions.
+  <a href="#legal">Full notice ↓</a>
+</div>
+
+<header class="masthead">
+  <div class="seal" aria-hidden="true">𐤀𐤁𐤂</div>
+  <h1 class="imperial-heading">Sovereign Imperial Administration<br/>of Sector Earth</h1>
+  <div class="subtitle">Central Registry · Orbital Inspectorate · Archival Ledger</div>
+  <div class="coords">Seat of the Crown — Dobrich, Sector Earth · 43.5667° N, 27.8333° E · Authenticated under Imperial Seal 𐤀𐤁𐤂</div>
+</header>
+
+<nav class="main-nav">
+  <a href="#station">Trans-Plutonian Station</a>
+  <a href="#registry">Archival Ledger</a>
+  <a href="#enrollment">Citizen Registry</a>
+  <a href="#legal">Legal Notice</a>
+</nav>
+
+<main>
+
+  <section id="intro">
+    <div class="container">
+      <p class="section-kicker">From the Office of the Crown</p>
+      <h2 class="imperial-heading">Welcome, Subject of Sector Earth</h2>
+      <p class="lede">
+        By decree of the Emperor of Earth, this terminal provides public access to the Central Archival Ledger:
+        the authoritative record of Imperial edicts, orbital construction licenses, violation notices, and
+        citizen designations currently in force across Sector Earth. All matters herein are administered from
+        the Seat of the Crown in Dobrich and are binding under Imperial Seal 𐤀𐤁𐤂 — independent of, and without
+        prejudice to, any terrestrial legal system.
+      </p>
+      <div class="badge-row">
+        <span class="badge">Seal verified 𐤀𐤁𐤂</span>
+        <span class="badge">Ledger status: operational</span>
+        <span class="badge">Sector: Earth</span>
+        <span class="badge">Jurisdiction: extraterrestrial / private</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="station">
+    <div class="container">
+      <p class="section-kicker">Imperial Infrastructure</p>
+      <h2 class="imperial-heading">The Trans-Plutonian Station</h2>
+      <p class="lede">
+        Positioned beyond the orbit of Pluto, in the outer Kuiper Belt, the Trans-Plutonian Station is the
+        Empire's primary deep-space facility for the containment, processing, and neutralization of terrestrial
+        negative energy, bureaucratic inertia, and unresolved earthly grievances. It also serves as the Empire's
+        principal storage depot for planetary foolishness collected under standing Imperial order.
+      </p>
+
+      <div class="station-grid">
+        <div class="doc-panel" data-stamp="Facility Brief">
+          <p style="margin-top:0;">
+            Citizens of Sector Earth may lease dedicated containment cells aboard the Station to permanently
+            offload personal stress, bad luck, administrative grief, and other toxic obligations beyond the
+            solar inner rim. Each cell is sealed, logged, and entered into the Central Archival Ledger under a
+            verifiable Serial Number.
+          </p>
+          <p>
+            The Station further functions as a listening post for the Orbital Inspectorate, which monitors
+            unauthorized low-Earth-orbit construction and issues corrective licensing as described in Section
+            II below.
+          </p>
+        </div>
+
+        <div class="station-stats">
+          <dl>
+            <dt>Designation</dt><dd>Trans-Plutonian Station, Hull EOE-TPS-1</dd>
+            <dt>Location</dt><dd>Outer Kuiper Belt, &gt; 40 AU</dd>
+            <dt>Function</dt><dd>Negative-energy containment &amp; foolishness storage</dd>
+            <dt>Capacity</dt><dd>Effectively unlimited (classified method)</dd>
+            <dt>Containment Status</dt><dd>Nominal</dd>
+            <dt>Operated By</dt><dd>Imperial Deep-Space Corps</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="registry">
+    <div class="container">
+      <p class="section-kicker">Section II — Public Archival Ledger</p>
+      <h2 class="imperial-heading">Active Edicts &amp; Orbital Licenses</h2>
+      <p class="lede">
+        Search the Central Archival Ledger by Record ID, subject, or classification. All entries are
+        authenticated under Imperial Seal 𐤀𐤁𐤂 and considered binding within Imperial jurisdiction.
+      </p>
+
+      <form id="registry-search-form" class="registry-search" role="search">
+        <input
+          id="registry-search-input"
+          type="text"
+          placeholder="Enter Serial / Record ID, subject, or keyword (e.g. EOE-2026-0007-NZ)"
+          autocomplete="off"
+        />
+        <button type="submit">Verify Record</button>
+        <button type="button" id="registry-clear" class="tier-btn">Show All</button>
+      </form>
+      <div id="registry-status" role="status">Contacting the Central Archival Ledger…</div>
+
+      <div id="record-list" class="record-list" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="enrollment">
+    <div class="container">
+      <p class="section-kicker">Section III — Registry Services</p>
+      <h2 class="imperial-heading">Citizen &amp; Subject Enrollment</h2>
+      <p class="lede">
+        Enroll in the Central Registry of Sector Earth. Each designation below is logged permanently under a
+        verifiable Serial Number and authenticated with Imperial Seal 𐤀𐤁𐤂.
+      </p>
+
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div class="tier-name">Containment Cell Lease</div>
+          <div class="tier-price">$19</div>
+          <ul>
+            <li>1 m³ of dedicated negative-energy storage aboard the Trans-Plutonian Station</li>
+            <li>Entry in the Public Archival Ledger with verifiable Serial Number</li>
+            <li>Printable Imperial Certificate bearing Seal 𐤀𐤁𐤂</li>
+          </ul>
+          <button class="tier-btn" disabled>Coming Soon</button>
+        </div>
+
+        <div class="tier-card">
+          <div class="tier-name">Bureaucracy Exemption Writ</div>
+          <div class="tier-price">$39</div>
+          <ul>
+            <li>Formal Writ of spiritual &amp; administrative exemption from mundane earthly paperwork</li>
+            <li>Verifiable registry entry with lookup Serial Number</li>
+            <li>Printable wall certificate (A4 / Letter)</li>
+          </ul>
+          <button class="tier-btn" disabled>Coming Soon</button>
+        </div>
+
+        <div class="tier-card">
+          <div class="tier-name">Honorary Sector Commander</div>
+          <div class="tier-price">$99</div>
+          <ul>
+            <li>Noble archival rank within the Administration of Sector Earth</li>
+            <li>Priority naming rights for a structural bulkhead aboard the Station</li>
+            <li>Gold-tier ledger inscription</li>
+          </ul>
+          <button class="tier-btn" disabled>Coming Soon</button>
+        </div>
+
+        <div class="tier-card vip">
+          <div class="tier-name">Perpetual Orbital Amnesty</div>
+          <div class="tier-price">$10,000</div>
+          <ul>
+            <li>Full retroactive pardon for unauthorized launches, satellites, or planetary infractions</li>
+            <li>Immediate cancellation of all pending weekly Inspectorate invoices</li>
+            <li>Gold-tier inscription at the top of the Central Ledger</li>
+            <li>Physical framing-grade Imperial Charter</li>
+            <li>Rank of Supreme Sector Commandant</li>
+          </ul>
+          <button class="tier-btn" disabled>Coming Soon</button>
+          <p style="font-size:11px; color:var(--parchment-dim); margin:0;">
+            Inquiries regarding this designation are received in writing by the Imperial Chancellery, Dobrich Seat. No electronic correspondence channel is currently published.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="legal">
+  <div class="container">
+    <div class="footer-seal">𐤀𐤁𐤂</div>
+    <div>Sovereign Imperial Administration of Sector Earth · Seat of the Crown, Dobrich · Seal 𐤀𐤁𐤂</div>
+
+    <div class="legal-block">
+      <strong>Constitutional &amp; Jurisdictional Notice.</strong> This website and the Central Archival Ledger
+      it presents constitute an independent, private, extraterrestrial archival registry maintained by the
+      Sovereign Imperial Administration of Sector Earth. All decrees, orbital construction licenses, violation
+      notices, invoices, and citizen designations recorded or referenced herein operate as a private, alternative
+      registry, wholly outside and without recognition by any terrestrial municipal, national, supranational, or
+      international statutory jurisdiction. Nothing on this site constitutes a claim of actual sovereignty,
+      governmental authority, legal title, or binding obligation under the law of any Earth nation; this
+      registry is presented as a work of satire and speculative world-building and confers no real-world rights,
+      property, titles, exemptions, or financial instruments. All entries are authenticated solely under Imperial
+      Seal 𐤀𐤁𐤂 and are binding, if at all, only within the fictional jurisdiction described above.
+      <br/><br/>
+      General inquiries are received in writing by the Imperial Chancellery, Dobrich Seat. No electronic
+      correspondence channel is currently published for this registry.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
