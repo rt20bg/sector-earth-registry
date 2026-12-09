@@ -1,30 +1,31 @@
 {
   "registry": "Sovereign Cadastral Registry & Official Ledger — Sector Earth",
   "seal": "𐤀𐤁𐤂",
+  "sovereign": "His Imperial Majesty Ivaylo Toshkov Anastasov",
   "lastUpdated": "2026-01-01",
   "cadastral": [
     {
       "id": "SE-CAD-0001",
-      "subject": "Central Administrative Seat (Dobrich, Terra)",
+      "subject": "Central Administrative Seat (Dobrich, Terra, 43.5667° N, 27.8333° E)",
       "classification": "Sovereign Command & Archival Node",
       "status": "ACTIVE",
       "dateIssued": "2026-01-01",
-      "summary": "Seat of the Crown and the Central Archival Ledger. All cadastral and enforcement records of Sector Earth are filed, authenticated, and retained at this node under Imperial Seal 𐤀𐤁𐤂.",
+      "summary": "Seat of the Crown and the Central Archival Ledger. All cadastral and regulatory records of Sector Earth are filed, authenticated, and retained at this node under Imperial Seal 𐤀𐤁𐤂.",
       "notes": "Foundational node of record; referenced by all subsequent cadastral entries."
     },
     {
       "id": "SE-CAD-0002",
       "subject": "Inner System & Cis-Lunar Zone (LEO / Luna)",
-      "classification": "Orbital Infrastructure & Helium-3 Reserve",
-      "status": "REGULATED / PARTIALLY LICENSED",
+      "classification": "Orbital Infrastructure & Helium-3 Strategic Reserve",
+      "status": "RESERVED / CONCESSION REQUIRED",
       "dateIssued": "2026-01-05",
-      "summary": "Encompasses Low Earth Orbit and the cis-lunar volume, including declared Helium-3 reserves on the lunar surface. Partial ex-officio licensing has been extended to existing terrestrial operators; further extraction concessions remain subject to Imperial review.",
-      "notes": "Cross-referenced with Edicts EOE-2026-0006-A, 0006-B, 0006-C."
+      "summary": "Encompasses Low Earth Orbit and the cis-lunar volume, including declared Helium-3 reserves on the lunar surface. Reserved pending receipt of qualifying technical filings under the Deep-Space Concession Protocol.",
+      "notes": "No concessions currently granted."
     },
     {
       "id": "SE-CAD-0003",
       "subject": "Main Asteroid Belt (Ceres, Vesta, 16 Psyche)",
-      "classification": "Metallic & Rare-Earth Strategic Reserve",
+      "classification": "Metallic & Rare-Earth Mineral Reserve",
       "status": "UNALLOCATED / CONCESSION REQUIRED",
       "dateIssued": "2026-01-05",
       "summary": "Designated strategic reserve of metallic and rare-earth bodies, including the Ceres and Vesta formations and the metallic asteroid 16 Psyche. No extraction concessions have been granted. All claims require a formal filing under the Deep-Space Concession Protocol.",
@@ -42,11 +43,11 @@
     {
       "id": "SE-CAD-0005",
       "subject": "Outer Kuiper Belt & Trans-Plutonian Perimeter",
-      "classification": "Frontier Telemetry, Customs & Entropic Containment Station",
+      "classification": "Frontier Telemetry, Transit Control & Boundary Perimeter",
       "status": "ACTIVE / RESTRICTED TRANSIT",
       "dateIssued": "2026-01-01",
-      "summary": "Frontier perimeter beyond the orbit of Pluto, maintained by the Imperial Deep-Space Corps for telemetry, customs inspection of outbound transits, and entropic containment operations. Transit beyond this perimeter is restricted pending Inspectorate clearance.",
-      "notes": "Operated in conjunction with the Orbital Inspectorate; see Imperial Edict No. 0003."
+      "summary": "Frontier perimeter beyond the orbit of Pluto, maintained for telemetry, transit control, and boundary enforcement of the outer solar system. Transit beyond this perimeter is restricted pending Inspectorate clearance.",
+      "notes": "Operated in conjunction with the Orbital Inspectorate; see Imperial Edict No. 0002."
     }
   ],
   "edicts": [
@@ -56,87 +57,35 @@
       "classification": "Foundational Proclamation & Imperial Charter of Sector Earth",
       "status": "ACTIVE",
       "dateIssued": "2026-01-01",
-      "summary": "Establishes the Imperial Charter, the Seat of the Crown at Dobrich, and the Central Cadastral Registry under the sole and exclusive sovereign authority of the Emperor of Earth.",
+      "summary": "Establishes the Imperial Charter, the Seat of the Crown at Dobrich, and the Central Cadastral Registry under the sole and exclusive sovereign authority of His Imperial Majesty Ivaylo Toshkov Anastasov.",
       "notes": "Foundational instrument; all other edicts and cadastral entries are subordinate to this Charter."
     },
     {
       "id": "EOE-2026-0002",
-      "subject": "Microsoft Corporation",
-      "classification": "Imperial Edict No. 0002 — Planetary Software Order & Interface Compliance",
-      "status": "ISSUED",
-      "dateIssued": "2026-01-03",
-      "summary": "Official directive regarding planetary software order, unsolicited system updates, and compliance with Imperial interface standards across Sector Earth.",
-      "notes": "Respondent has not yet acknowledged receipt. Reminder notice pending."
-    },
-    {
-      "id": "EOE-2026-0003",
       "subject": "All Orbital Operators, Sector Earth",
-      "classification": "Imperial Edict No. 0003 — Orbital Debris Mitigation & Deep-Space Transit Corridor Preservation",
+      "classification": "Imperial Edict on Orbital Debris Mitigation & Deep-Space Transit Corridor Preservation",
       "status": "ACTIVE",
       "dateIssued": "2026-01-06",
       "summary": "Binds all orbital operators within Sector Earth to debris mitigation standards and preservation of designated deep-space transit corridors serving the Trans-Plutonian Perimeter and beyond.",
-      "notes": "Enforced jointly by the Orbital Inspectorate and the Imperial Deep-Space Corps."
+      "notes": "Enforced by the Orbital Inspectorate."
     },
     {
-      "id": "EOE-2026-0004",
+      "id": "EOE-2026-0003",
       "subject": "All Terrestrial States & Private Claimants",
-      "classification": "Imperial Edict No. 0004 — Nullifying Unilateral Terrestrial Celestial Claims & Private Star/Lunar Deeds",
+      "classification": "Imperial Edict Nullifying Unilateral Sub-Planetary Celestial Claims & Unauthorized Off-World Deeds",
       "status": "ACTIVE",
       "dateIssued": "2026-01-08",
       "summary": "Declares null and void ab initio all off-world permits, treaties, star registrations, and private lunar or planetary deeds issued by terrestrial states or commercial entities without Imperial Seal 𐤀𐤁𐤂.",
       "notes": "Applies retroactively to all prior terrestrial celestial-claim instruments."
     },
     {
-      "id": "EOE-2026-0005",
+      "id": "EOE-2026-0004",
       "subject": "Prospective Concession Holders",
-      "classification": "Imperial Edict No. 0005 — Extraterrestrial & Interplanetary Mineral Concession Protocols",
+      "classification": "Imperial Edict Governing Extraterrestrial & Interplanetary Mineral Concession Protocols",
       "status": "ACTIVE",
       "dateIssued": "2026-01-09",
       "summary": "Establishes the governing protocol for extraterrestrial and interplanetary mineral extraction concessions, including technical filing requirements and sovereign royalty considerations. See Section III.",
-      "notes": "Reference instrument for all cadastral entries marked UNALLOCATED or OPEN FOR DEEP-SPACE CONCESSION INQUIRIES."
-    },
-    {
-      "id": "EOE-2026-0006-A",
-      "subject": "United States Orbital Sector (Washington)",
-      "classification": "Ex-Officio Low Earth Orbit (LEO) Construction & Station License",
-      "status": "LICENSED EX-OFFICIO",
-      "dateIssued": "2026-01-10",
-      "summary": "Sovereign building permit authorizing satellite constellations and orbital infrastructure between 400 km and 1,200 km altitude, granted with amnesty for prior launches provided transit corridors to the Trans-Plutonian Perimeter remain unobstructed.",
-      "notes": "Issued ex-officio to avoid unnecessary demolition proceedings."
-    },
-    {
-      "id": "EOE-2026-0006-B",
-      "subject": "Eurasian Orbital Sector (Moscow)",
-      "classification": "Ex-Officio Low Earth Orbit (LEO) Construction & Station License",
-      "status": "LICENSED EX-OFFICIO",
-      "dateIssued": "2026-01-10",
-      "summary": "Sovereign orbital construction permit covering inclined and polar low-Earth trajectories, subject to standard Imperial fire-safety and orbital debris protocols under Edict No. 0003.",
-      "notes": "Issued ex-officio, concurrent with EOE-2026-0006-A and EOE-2026-0006-C."
-    },
-    {
-      "id": "EOE-2026-0006-C",
-      "subject": "Eastern Orbital Sector (Beijing)",
-      "classification": "Ex-Officio Low Earth Orbit (LEO) Construction & Station License",
-      "status": "LICENSED EX-OFFICIO",
-      "dateIssued": "2026-01-10",
-      "summary": "Sovereign operating license for orbital station modules at 41.5° inclination, issued ex-officio by the Chief Inspectorate to prevent mandatory demolition proceedings for unpermitted orbital structures.",
-      "notes": "Issued ex-officio, concurrent with EOE-2026-0006-A and EOE-2026-0006-B."
-    },
-    {
-      "id": "EOE-2026-0007-NZ",
-      "subject": "Mahia Launch Complex (New Zealand / Rocket Lab)",
-      "classification": "Notice of Orbital Violation & Weekly Billing",
-      "status": "IN VIOLATION / ACTIVE BILLING",
-      "dateIssued": "2026-01-14",
-      "summary": "Unauthorized construction and unpermitted payload deployment into Low Earth Orbit (500 km) without prior architectural visa from Dobrich. Assessed a recurring weekly administrative fee of 10.00 Imperial Credits (Invoice #NZ-001) pending full regularization.",
-      "notes": "Invoice #NZ-001 recurs weekly until regularization. No payment received to date.",
-      "invoice": {
-        "number": "NZ-001",
-        "amount": 10.0,
-        "currency": "Imperial Credits",
-        "frequency": "WEEKLY",
-        "status": "OUTSTANDING"
-      }
+      "notes": "Reference instrument for all cadastral entries marked RESERVED, UNALLOCATED, or OPEN FOR DEEP-SPACE CONCESSION INQUIRIES."
     }
   ]
 }

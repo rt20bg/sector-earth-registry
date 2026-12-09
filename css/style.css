@@ -138,6 +138,22 @@ a:hover { color: var(--terminal-green); }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+.masthead .sovereign-line {
+  margin-top: 22px;
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  color: var(--parchment);
+  letter-spacing: 0.02em;
+}
+.masthead .sovereign-line span {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-family: 'Space Mono', monospace;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
 .masthead .coords {
   margin-top: 18px;
   font-size: 12px;
@@ -147,6 +163,16 @@ a:hover { color: var(--terminal-green); }
   margin-left: auto;
   margin-right: auto;
   line-height: 1.8;
+}
+.masthead .mobility-note {
+  margin: 16px auto 0;
+  max-width: 640px;
+  font-size: 11px;
+  color: var(--parchment-dim);
+  line-height: 1.7;
+}
+.masthead .mobility-note strong {
+  color: var(--terminal-green);
 }
 
 /* ---------- Nav ---------- */
@@ -310,11 +336,8 @@ section h2.imperial-heading {
   border-left: 3px solid var(--terminal-green);
   padding: 16px 20px;
 }
-.record-card.status-violation { border-left-color: var(--alert); }
-.record-card.status-restricted { border-left-color: var(--terminal-amber); }
-.record-card.status-issued,
-.record-card.status-licensed,
-.record-card.status-regulated { border-left-color: var(--terminal-amber); }
+.record-card.status-restricted,
+.record-card.status-reserved { border-left-color: var(--terminal-amber); }
 .record-card.status-pending { border-left-color: var(--line); }
 .record-card.status-open { border-left-color: var(--gold); }
 
@@ -339,12 +362,9 @@ section h2.imperial-heading {
   border: 1px solid var(--line);
   color: var(--parchment-dim);
 }
-.record-card.status-violation .record-status { color: var(--alert); border-color: var(--alert); }
-.record-card.status-restricted .record-status { color: var(--terminal-amber); border-color: var(--terminal-amber); }
+.record-card.status-restricted .record-status,
+.record-card.status-reserved .record-status { color: var(--terminal-amber); border-color: var(--terminal-amber); }
 .record-card.status-active .record-status { color: var(--terminal-green); border-color: var(--terminal-green); }
-.record-card.status-issued .record-status,
-.record-card.status-licensed .record-status,
-.record-card.status-regulated .record-status { color: var(--terminal-amber); border-color: var(--terminal-amber); }
 .record-card.status-pending .record-status { color: var(--parchment-dim); border-color: var(--line); }
 .record-card.status-open .record-status { color: var(--gold-bright); border-color: var(--gold); }
 
@@ -369,16 +389,20 @@ section h2.imperial-heading {
   font-size: 11px;
   color: var(--terminal-amber);
 }
-.invoice-box {
-  margin-top: 12px;
-  border: 1px dashed var(--alert);
-  padding: 8px 12px;
-  font-size: 12px;
-  color: var(--alert);
-  display: inline-block;
-}
-
 /* ---------- Concession protocol ---------- */
+.protocol-subhead {
+  font-family: 'Cinzel', serif;
+  font-size: 15px;
+  color: var(--gold-bright);
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.doc-panel p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--parchment-dim);
+}
 .protocol-list {
   margin: 0;
   padding-left: 22px;
@@ -418,6 +442,36 @@ section h2.imperial-heading {
 .btn-outline:hover {
   border-color: var(--gold);
   color: var(--gold-bright);
+}
+
+/* ---------- Signature block ---------- */
+.signature-block {
+  padding: 36px 0;
+  text-align: right;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.signature-block p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: var(--parchment-dim);
+}
+.signature-block .sig-name {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: var(--gold-bright);
+  margin-top: 10px;
+}
+.signature-block .sig-title {
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--parchment);
+}
+.signature-block .sig-node {
+  font-size: 11px;
+  color: var(--terminal-green);
 }
 
 /* ---------- Footer ---------- */

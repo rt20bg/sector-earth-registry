@@ -6,22 +6,16 @@
 
   function statusClass(status) {
     const s = status.toUpperCase();
-    if (s.includes("VIOLATION")) return "status-violation";
     if (s.includes("RESTRICTED")) return "status-restricted";
+    if (s.includes("RESERVED")) return "status-reserved";
     if (s.includes("UNALLOCATED")) return "status-pending";
     if (s.includes("OPEN FOR")) return "status-open";
-    if (s.includes("REGULATED")) return "status-regulated";
-    if (s.includes("LICENSED")) return "status-licensed";
-    if (s.includes("ISSUED")) return "status-issued";
     if (s.includes("ACTIVE")) return "status-active";
     return "";
   }
 
   function recordCard(r) {
     const cls = statusClass(r.status);
-    const invoice = r.invoice
-      ? `<div class="invoice-box">Invoice #${r.invoice.number} — ${r.invoice.amount.toFixed(2)} ${r.invoice.currency} / ${r.invoice.frequency} — ${r.invoice.status}</div>`
-      : "";
     return `
       <article class="record-card ${cls}">
         <div class="record-head">
@@ -32,7 +26,6 @@
         <div class="record-classification">${r.classification}</div>
         <p class="record-summary">${r.summary}</p>
         <div class="record-meta">Issued: ${r.dateIssued}${r.notes ? " · " + r.notes : ""}</div>
-        ${invoice}
       </article>
     `;
   }
