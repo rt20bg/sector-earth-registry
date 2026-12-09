@@ -17,10 +17,10 @@
       "id": "SE-CAD-0002",
       "subject": "Earth Orbital & Cis-Lunar Zone (LEO / Luna)",
       "classification": "Orbital Infrastructure & Helium-3 Strategic Reserve",
-      "status": "OPEN TO EARTH-ORIGIN OPERATORS",
+      "status": "EARTH-ORIGIN USE EXEMPT",
       "dateIssued": "2026-12-09",
-      "summary": "Encompasses Earth orbital space and the cis-lunar region, including the Moon and its helium-3 resources. All terrestrial nations, persons, and Earth-origin operators are exempt for their own activities throughout Sector Earth under Clause I.7. Non-terrestrial counterparties do not inherit that exemption through intermediaries.",
-      "notes": "Universal terrestrial exemption under Clause I.7; recognized Earth-origin communities also qualify under Clause I.10."
+      "summary": "Encompasses Earth orbital space and the cis-lunar region, including the Moon and its helium-3 resources. Earth-origin use is exempt under Clause I.7; prospective non-terrestrial resource agreements are governed by Section III.",
+      "notes": "See Clause I.7 for the ultimate-beneficiary rule."
     },
     {
       "id": "SE-CAD-0003",
@@ -29,7 +29,7 @@
       "status": "OPEN FOR NON-TERRESTRIAL CONCESSION INQUIRIES",
       "dateIssued": "2026-12-09",
       "summary": "Designated resource interests in the Main Asteroid Belt, including Ceres, Vesta, and 16 Psyche. No Imperial extraction concessions have been recorded. Prospective concessions are subject to Section III.",
-      "notes": "Earth-origin operators are exempt for their own activities under Clause I.7."
+      "notes": "Earth-origin use exempt under Clause I.7."
     },
     {
       "id": "SE-CAD-0004",
@@ -38,7 +38,7 @@
       "status": "OPEN FOR NON-TERRESTRIAL CONCESSION INQUIRIES",
       "dateIssued": "2026-12-09",
       "summary": "Covers the Saturnian system, including rings A through G, Titan's hydrocarbon resources, and Enceladus's water resources. Open for preliminary inquiries and negotiated concession proposals.",
-      "notes": "No non-terrestrial concessions currently recorded. Earth-origin operators are exempt for their own activities."
+      "notes": "No non-terrestrial concessions currently recorded. See Clause I.7."
     },
     {
       "id": "SE-CAD-0005",
@@ -47,7 +47,7 @@
       "status": "NON-TERRESTRIAL TRANSIT AGREEMENTS",
       "dateIssued": "2026-12-09",
       "summary": "Records the Crown's declared frontier interests beyond Pluto, including associated orbital transit corridors within the territorial scope of the Charter. Proposed Imperial transit agreements are subject to the Concession Protocol.",
-      "notes": "Earth-origin operators are exempt under Clause I.7; see Imperial Edict No. 0002."
+      "notes": "Earth-origin activities exempt under Clause I.7; see Imperial Edict No. 0002."
     }
   ],
   "edicts": [
@@ -85,7 +85,7 @@
       "status": "ACTIVE",
       "dateIssued": "2026-12-09",
       "summary": "Establishes the protocol for prospective extraterrestrial and interplanetary resource concessions, including preliminary inquiries, technical filings, negotiated consideration, and registration of mutually accepted agreements. See Section III.",
-      "notes": "Applies to non-exempt non-terrestrial counterparties, including indirect commercial interests exercised through terrestrial intermediaries under Clause I.7."
+      "notes": "Ultimate resource destination and eligibility are governed by Clause I.7."
     },
     {
       "id": "EOE-2026-0005",
@@ -111,7 +111,7 @@
       "classification": "Imperial Edict on Terrestrial Ancestry & Returning Civilizations",
       "status": "ACTIVE",
       "dateIssued": "2026-12-09",
-      "summary": "Establishes an evidence-based application process for hypothetical civilizations of terrestrial origin, irrespective of biological ancestry, historical epoch, or later migration beyond Earth. Recognized applicants receive the terrestrial exemption under Clause I.7 throughout Sector Earth.",
+      "summary": "Establishes an evidence-based application process for hypothetical civilizations of terrestrial origin, irrespective of biological ancestry, historical epoch, or later migration beyond Earth. Recognized applicants qualify for the exemption defined in Clause I.7.",
       "notes": "No such community is presumed to exist. See Clause I.10."
     },
     {
@@ -125,12 +125,12 @@
     },
     {
       "id": "EOE-2026-0009",
-      "subject": "Non-Terrestrial Principals & Commercial Intermediaries",
-      "classification": "Imperial Edict on Non-Transferability of Terrestrial Exemptions",
+      "subject": "Resource Exports & Non-Terrestrial Beneficiaries",
+      "classification": "Imperial Edict on Ultimate Resource Destination & Non-Transferability of Exemptions",
       "status": "ACTIVE",
       "dateIssued": "2026-12-09",
-      "summary": "The terrestrial exemption does not transfer to non-terrestrial principals or beneficiaries through intermediaries, marriage, naturalization, residence, passports, incorporation, vessel registration, or joint ventures. Eligibility is assessed by actual origin, beneficial ownership, effective control, and economic substance, including in large-scale mixed-origin operations. Prospective terms are negotiated with the non-terrestrial counterparty; independent terrestrial activities remain exempt.",
-      "notes": "See Clause I.7. Additional exemptions require express agreement; terrestrial legal status remains unaffected."
+      "summary": "Resources originating within Sector Earth and destined for non-terrestrial use or benefit fall within the prospective concession and tariff framework, including exports, derived products, energy, and indirect transactions. Eligibility depends on actual origin, effective control, and ultimate economic benefit, not formal status or intermediaries. Earth-origin participants remain exempt; any proposed obligations are negotiated with the non-terrestrial counterparty.",
+      "notes": "See Clause I.7, including the exemption for exclusively Earth-origin use outside Sector Earth."
     }
   ]
 }
