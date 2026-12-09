@@ -1,26 +1,28 @@
 # Sector Earth Registry — emperorofearth.com
 
-Satirical "imperial" archive site for the Sovereign Imperial Administration of Sector Earth.
-Static site, no backend, deployable as-is on GitHub Pages.
+Satirical "imperial" sovereign cadastral registry site for the Sovereign Imperial Administration of
+Sector Earth — a cold, bureaucratic ledger for the preemptive registration of planetary/systemic
+sovereignty and mineral extraction rights across the Sol System. Static site, no backend, no retail
+monetization, deployable as-is on GitHub Pages.
 
 ## Structure
 
-- `index.html` — the whole site (masthead, Trans-Plutonian Station, Archival Ledger, Citizen Registry, legal notice)
+- `index.html` — the whole site (masthead, Imperial Charter, Cadastral Ledger, Edicts Ledger, Concession Protocol, legal notice)
 - `css/style.css` — imperial/terminal visual theme
-- `js/main.js` — loads `records.json` and powers the serial-number / keyword search
-- `records.json` — the public registry data (edicts, licenses, violation notices)
+- `js/main.js` — loads `records.json` and powers the two ledger lookups (cadastral + edicts)
+- `records.json` — the public registry data, split into two ledgers: `cadastral` (systemic sovereignty / mineral rights) and `edicts` (decrees, licenses, violation notices)
 - `CNAME` — custom domain for GitHub Pages (`emperorofearth.com`)
 
 ## Editing the registry
 
-Add, edit, or remove entries directly in `records.json`. Each record:
+Add, edit, or remove entries directly in `records.json`, under either the `cadastral` or `edicts` array. Each record:
 
 ```json
 {
-  "id": "EOE-2026-XXXX",
+  "id": "SE-CAD-XXXX or EOE-2026-XXXX",
   "subject": "…",
   "classification": "…",
-  "status": "ACTIVE | ISSUED | LICENSED (EX-OFFICIO) | IN VIOLATION / ACTIVE BILLING",
+  "status": "ACTIVE | ISSUED | LICENSED EX-OFFICIO | REGULATED / PARTIALLY LICENSED | UNALLOCATED / CONCESSION REQUIRED | OPEN FOR DEEP-SPACE CONCESSION INQUIRIES | ACTIVE / RESTRICTED TRANSIT | IN VIOLATION / ACTIVE BILLING",
   "dateIssued": "YYYY-MM-DD",
   "summary": "…",
   "notes": "…",
@@ -28,7 +30,9 @@ Add, edit, or remove entries directly in `records.json`. Each record:
 }
 ```
 
-`invoice` is optional — only used for billing-type violation records.
+`invoice` is optional — only used for billing-type violation records. The status string drives the
+card's color coding in `js/main.js` (`statusClass()`), matched by keyword, so keep new statuses
+consistent with the existing vocabulary above or extend that function.
 
 ## Local preview
 
