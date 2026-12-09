@@ -494,3 +494,11 @@ footer .legal-block {
   line-height: 1.7;
 }
 footer .legal-block strong { color: var(--parchment); }
+
+footer .scope-note {
+  max-width: 760px;
+  font-size: 11px;
+  opacity: 0.55;
+  margin-top: 24px;
+  line-height: 1.6;
+}
