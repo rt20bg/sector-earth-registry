@@ -486,19 +486,13 @@ footer .footer-seal {
   font-size: 20px;
   margin-bottom: 8px;
 }
-footer .legal-block {
+footer .scope-note {
   max-width: 760px;
   border-top: 1px solid var(--line);
   padding-top: 18px;
-  margin-top: 18px;
-  line-height: 1.7;
-}
-footer .legal-block strong { color: var(--parchment); }
-
-footer .scope-note {
-  max-width: 760px;
   font-size: 11px;
   opacity: 0.55;
-  margin-top: 24px;
+  margin-top: 18px;
   line-height: 1.6;
 }
+footer .scope-note strong { color: var(--parchment); }
