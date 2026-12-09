@@ -7,6 +7,56 @@
 <meta name="description" content="Sovereign Imperial Administration of Sector Earth — private registry of declared sovereignty, resource claims, and prospective interplanetary concessions across the Sol System. Seat of the Crown: Dobrich." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2305070a'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23f0c84b'%3E%F0%90%A4%80%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="css/style.css" />
+<style>
+/* Treasury: high-contrast calls to action, matching the Imperial palette. */
+.treasury-cta, nav.main-nav a.treasury-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55em;
+  padding: .8em 1.3em;
+  border: 1px solid var(--gold-bright);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #f0c84b, #c9a227);
+  color: #080a0d;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 0 18px rgba(240, 200, 75, .19);
+  transition: background .15s ease, box-shadow .15s ease;
+}
+.treasury-cta:hover, nav.main-nav a.treasury-cta:hover {
+  background: #ffe28a;
+  color: #080a0d;
+  box-shadow: 0 0 22px rgba(240, 200, 75, .35);
+}
+.treasury-cta:focus-visible {
+  outline: 2px solid var(--parchment);
+  outline-offset: 4px;
+}
+nav.main-nav { align-items: center; }
+nav.main-nav a.treasury-cta { padding: .45em .9em; }
+#treasury {
+  scroll-margin-top: 110px;
+  border-color: var(--gold);
+  background: linear-gradient(125deg, rgba(201,162,39,.10), transparent 65%),
+              linear-gradient(180deg,var(--panel-raised),var(--panel));
+}
+#treasury p + p { margin-top: 14px; }
+#treasury .treasury-payment { margin-top: 22px; }
+#treasury .treasury-payment small {
+  display: block;
+  margin-top: 8px;
+  color: var(--parchment-dim);
+}
+#treasury .treasury-threshold { color: var(--gold-bright); font-weight: 700; }
+@media (max-width: 700px) {
+  nav.main-nav { gap: 12px 18px; padding: 12px 10px; }
+  #treasury { scroll-margin-top: 160px; }
+  #treasury .protocol-subhead { padding-top: 26px; }
+  #treasury .treasury-cta { width: 100%; }
+}
+</style>
 </head>
 <body>
 <div class="crt-overlay" aria-hidden="true"></div>
@@ -52,6 +102,7 @@
   <a href="#edicts">Edicts Ledger</a>
   <a href="#protocol">Concession Protocol</a>
   <a href="#legal">Legal Notice</a>
+  <a class="treasury-cta" href="#treasury">Imperial Treasury</a>
 </nav>
 
 <main>
@@ -454,20 +505,20 @@
           mining concessions, diplomatic privileges or entitlement to an audience.
         </p>
         <p>
-          Correspondence associated with verified financial contributions totalling USD 1,000,000
-          or more, or the equivalent in other terrestrial currencies, is eligible for priority
+          Correspondence associated with verified financial contributions totalling <strong class="treasury-threshold">USD 1,000,000
+          or more</strong>, or the equivalent in other terrestrial currencies, is eligible for priority
           consideration at the Chancellery's discretion, only after the funds have been successfully
           withdrawn from the payment platform and credited to the recipient's bank account.
           Promises of payment, pending transfers, payment screenshots and financial guarantees
           do not qualify. Priority consideration does not guarantee a response or agreement.
           All contributions are subject to applicable terrestrial law.
         </p>
-        <p>
-          <a href="https://www.paypal.com/donate/?hosted_button_id=QCLB2E7GT5T9S"
-             target="_blank" rel="noopener noreferrer"
-             style="display:inline-block;padding:0.7em 1.2em;border:1px solid currentColor;text-decoration:none;font-weight:600;">
+        <p class="treasury-payment">
+          <a class="treasury-cta" href="https://www.paypal.com/donate/?hosted_button_id=QCLB2E7GT5T9S"
+             target="_blank" rel="noopener noreferrer">
             Contribute to the Imperial Treasury via PayPal
           </a>
+          <small>Voluntary support · Choose your own amount · Payment via PayPal</small>
         </p>
       </div>
 
