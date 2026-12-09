@@ -488,11 +488,14 @@ footer .footer-seal {
 }
 footer .scope-note {
   max-width: 760px;
-  border-top: 1px solid var(--line);
-  padding-top: 18px;
   font-size: 11px;
   opacity: 0.55;
-  margin-top: 18px;
+  margin-top: 10px;
   line-height: 1.6;
+}
+footer .scope-note:first-of-type {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 18px;
 }
 footer .scope-note strong { color: var(--parchment); }
