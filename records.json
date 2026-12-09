@@ -2,33 +2,33 @@
   "registry": "Sovereign Cadastral Registry & Official Ledger — Sector Earth",
   "seal": "𐤀𐤁𐤂",
   "sovereign": "His Imperial Majesty Ivaylo Toshkov Anastasov",
-  "lastUpdated": "2026-01-01",
+  "lastUpdated": "2026-12-09",
   "cadastral": [
     {
       "id": "SE-CAD-0001",
       "subject": "Central Administrative Seat (Dobrich, Terra, 43.5667° N, 27.8333° E)",
       "classification": "Sovereign Command & Archival Node",
       "status": "ACTIVE",
-      "dateIssued": "2026-01-01",
+      "dateIssued": "2026-12-09",
       "summary": "Seat of the Crown and the Central Archival Ledger. All cadastral and regulatory records of Sector Earth are filed, authenticated, and retained at this node under Imperial Seal 𐤀𐤁𐤂.",
       "notes": "Foundational node of record; referenced by all subsequent cadastral entries."
     },
     {
       "id": "SE-CAD-0002",
-      "subject": "Inner System & Cis-Lunar Zone (LEO / Luna)",
+      "subject": "Earth Orbital & Cis-Lunar Zone (LEO / Luna)",
       "classification": "Orbital Infrastructure & Helium-3 Strategic Reserve",
       "status": "RESERVED / CONCESSION REQUIRED",
-      "dateIssued": "2026-01-05",
-      "summary": "Encompasses Low Earth Orbit and the cis-lunar volume, including declared Helium-3 reserves on the lunar surface. Reserved pending receipt of qualifying technical filings under the Deep-Space Concession Protocol.",
+      "dateIssued": "2026-12-09",
+      "summary": "Encompasses Low Earth Orbit and the cis-lunar region, including lunar helium-3 resource interests. Reserved pending review of prospective concession filings.",
       "notes": "No concessions currently granted."
     },
     {
       "id": "SE-CAD-0003",
       "subject": "Main Asteroid Belt (Ceres, Vesta, 16 Psyche)",
-      "classification": "Metallic & Rare-Earth Mineral Reserve",
+      "classification": "Metallic & Other Mineral Resource Interests",
       "status": "UNALLOCATED / CONCESSION REQUIRED",
-      "dateIssued": "2026-01-05",
-      "summary": "Designated strategic reserve of metallic and rare-earth bodies, including the Ceres and Vesta formations and the metallic asteroid 16 Psyche. No extraction concessions have been granted. All claims require a formal filing under the Deep-Space Concession Protocol.",
+      "dateIssued": "2026-12-09",
+      "summary": "Designated resource interests in the Main Asteroid Belt, including Ceres, Vesta, and 16 Psyche. No Imperial extraction concessions have been recorded. Prospective concessions are subject to Section III.",
       "notes": "Unallocated pending receipt of qualifying technical filings."
     },
     {
@@ -36,18 +36,18 @@
       "subject": "Saturnian System (Rings A–G, Titan, Enceladus)",
       "classification": "Hydrocarbon, Cryogenic Water & Ring-Mass Reserve",
       "status": "OPEN FOR DEEP-SPACE CONCESSION INQUIRIES",
-      "dateIssued": "2026-01-07",
-      "summary": "Covers the Saturnian ring system (A through G), hydrocarbon reserves of Titan, and the cryogenic water reserves of Enceladus. Open for review of qualifying concession filings from entities with verified interplanetary extraction capability.",
+      "dateIssued": "2026-12-09",
+      "summary": "Covers the Saturnian system, including rings A through G, Titan's hydrocarbon resources, and Enceladus's water resources. Open for preliminary inquiries and negotiated concession proposals.",
       "notes": "No concessions currently granted. See Section III, Deep-Space Concession Protocol."
     },
     {
       "id": "SE-CAD-0005",
       "subject": "Outer Kuiper Belt & Trans-Plutonian Perimeter",
-      "classification": "Frontier Telemetry, Transit Control & Boundary Perimeter",
-      "status": "ACTIVE / RESTRICTED TRANSIT",
-      "dateIssued": "2026-01-01",
-      "summary": "Frontier perimeter beyond the orbit of Pluto, maintained for telemetry, transit control, and boundary enforcement of the outer solar system. Transit beyond this perimeter is restricted pending Inspectorate clearance.",
-      "notes": "Operated in conjunction with the Orbital Inspectorate; see Imperial Edict No. 0002."
+      "classification": "Declared Frontier & Transit Corridor Interests",
+      "status": "RESERVED / TRANSIT AGREEMENT REQUIRED",
+      "dateIssued": "2026-12-09",
+      "summary": "Records the Crown's declared frontier interests beyond Pluto, including associated orbital transit corridors within the territorial scope of the Charter. Proposed Imperial transit agreements are subject to the Concession Protocol.",
+      "notes": "Internal registry designation; see Imperial Edict No. 0002."
     }
   ],
   "edicts": [
@@ -56,7 +56,7 @@
       "subject": "Sector Earth",
       "classification": "Foundational Proclamation & Imperial Charter of Sector Earth",
       "status": "ACTIVE",
-      "dateIssued": "2026-01-01",
+      "dateIssued": "2026-12-09",
       "summary": "Establishes the Imperial Charter, the Seat of the Crown at Dobrich, and the Central Cadastral Registry under the sole and exclusive sovereign authority of His Imperial Majesty Ivaylo Toshkov Anastasov.",
       "notes": "Foundational instrument; all other edicts and cadastral entries are subordinate to this Charter."
     },
@@ -65,26 +65,26 @@
       "subject": "All Orbital Operators, Sector Earth",
       "classification": "Imperial Edict on Orbital Debris Mitigation & Deep-Space Transit Corridor Preservation",
       "status": "ACTIVE",
-      "dateIssued": "2026-01-06",
-      "summary": "Binds all orbital operators within Sector Earth to debris mitigation standards and preservation of designated deep-space transit corridors serving the Trans-Plutonian Perimeter and beyond.",
-      "notes": "Enforced by the Orbital Inspectorate."
+      "dateIssued": "2026-12-09",
+      "summary": "Establishes the Registry's proposed debris mitigation and deep-space transit corridor requirements for prospective Imperial agreements.",
+      "notes": "Technical requirements are negotiated under Section III."
     },
     {
       "id": "EOE-2026-0003",
       "subject": "All Terrestrial States & Private Claimants",
-      "classification": "Imperial Edict Nullifying Unilateral Sub-Planetary Celestial Claims & Unauthorized Off-World Deeds",
+      "classification": "Imperial Edict on Non-Recognition of Competing Claims & Off-World Instruments",
       "status": "ACTIVE",
-      "dateIssued": "2026-01-08",
-      "summary": "Declares null and void ab initio all off-world permits, treaties, star registrations, and private lunar or planetary deeds issued by terrestrial states or commercial entities without Imperial Seal 𐤀𐤁𐤂.",
-      "notes": "Applies retroactively to all prior terrestrial celestial-claim instruments."
+      "dateIssued": "2026-12-09",
+      "summary": "For purposes of this Registry, competing claims and third-party permits are not recognized as grants of Imperial rights. Only instruments authorized by the Crown and recorded in the Registry constitute Imperial concessions.",
+      "notes": "Subject to the Charter and Jurisdictional & Non-Recognition Notice."
     },
     {
       "id": "EOE-2026-0004",
       "subject": "Prospective Concession Holders",
       "classification": "Imperial Edict Governing Extraterrestrial & Interplanetary Mineral Concession Protocols",
       "status": "ACTIVE",
-      "dateIssued": "2026-01-09",
-      "summary": "Establishes the governing protocol for extraterrestrial and interplanetary mineral extraction concessions, including technical filing requirements and sovereign royalty considerations. See Section III.",
+      "dateIssued": "2026-12-09",
+      "summary": "Establishes the protocol for prospective extraterrestrial and interplanetary resource concessions, including preliminary inquiries, technical filings, negotiated consideration, and registration of mutually accepted agreements. See Section III.",
       "notes": "Reference instrument for all cadastral entries marked RESERVED, UNALLOCATED, or OPEN FOR DEEP-SPACE CONCESSION INQUIRIES."
     }
   ]
