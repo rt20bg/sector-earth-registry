@@ -20,7 +20,7 @@
       "status": "OPEN FOR TERRESTRIAL NATIONS",
       "dateIssued": "2026-12-09",
       "summary": "Encompasses Earth orbital space and the cis-lunar region, including the Moon and its helium-3 resources. All terrestrial nations and their duly authorized operators enjoy open access, exploration, use, and extraction under Clause I.7, without Imperial permission, filing, or fees. Non-terrestrial entities remain subject to the concession protocol.",
-      "notes": "Standing exemption under Clause I.7; no individual concessions required for eligible terrestrial activities."
+      "notes": "Standing exemption under Clause I.7; qualifying Earth-origin communities may apply under Clause I.10."
     },
     {
       "id": "SE-CAD-0003",
@@ -95,6 +95,24 @@
       "dateIssued": "2026-12-09",
       "summary": "Establishes the prospective framework for negotiated transit charges, orbital access, atmospheric entry, landing and docking fees, customs duties, and related administrative charges for non-terrestrial visiting craft under Clause I.8.",
       "notes": "Individual agreements; no fixed tariff schedule. Terrestrial access exemption under Clause I.7 remains unaffected."
+    },
+    {
+      "id": "EOE-2026-0006",
+      "subject": "Prospective Legacy Installation Operators",
+      "classification": "Imperial Edict on Transitional Registration & Administrative Amnesty",
+      "status": "ACTIVE",
+      "dateIssued": "2026-12-09",
+      "summary": "Establishes a voluntary 180-Earth-day registration period following acknowledged contact, eligibility for waiver of retrospective Registry charges, and individual negotiation of future arrangements for hypothetical pre-existing non-terrestrial installations. Antiquity of occupation alone does not establish automatic recognition of proprietary rights or tariff exemptions.",
+      "notes": "Initial inquiries are free. See Clause I.9."
+    },
+    {
+      "id": "EOE-2026-0007",
+      "subject": "Prospective Earth-Origin Communities",
+      "classification": "Imperial Edict on Terrestrial Ancestry & Returning Civilizations",
+      "status": "ACTIVE",
+      "dateIssued": "2026-12-09",
+      "summary": "Establishes an evidence-based application process for hypothetical civilizations of terrestrial origin, irrespective of biological ancestry, historical epoch, or later migration beyond Earth. Recognized applicants are eligible for Earth orbital and lunar access exemptions and preferential negotiated transit arrangements.",
+      "notes": "No such community is presumed to exist. See Clause I.10."
     }
   ]
 }
